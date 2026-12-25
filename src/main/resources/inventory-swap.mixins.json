@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "dev.inventorytrouble.mixin",
+  "package": "dev.inventoryswap.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "InventoryAccessor",

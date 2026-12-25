@@ -1,7 +1,7 @@
-package dev.inventorytrouble;
+package dev.inventoryswap;
 
-import dev.inventorytrouble.mixin.EntityEquipmentAccessor;
-import dev.inventorytrouble.mixin.InventoryAccessor;
+import dev.inventoryswap.mixin.EntityEquipmentAccessor;
+import dev.inventoryswap.mixin.InventoryAccessor;
 import net.minecraft.core.NonNullList;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EquipmentSlot;

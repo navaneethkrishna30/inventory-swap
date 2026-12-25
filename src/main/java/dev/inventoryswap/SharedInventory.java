@@ -1,4 +1,4 @@
-package dev.inventorytrouble;
+package dev.inventoryswap;
 
 import com.mojang.serialization.Codec;
 import dev.challengecore.Challenge;
@@ -34,7 +34,7 @@ final class SharedInventory {
     private Contents shared;
 
     private static Identifier id(String path) {
-        return Identifier.fromNamespaceAndPath("inventory-trouble", path);
+        return Identifier.fromNamespaceAndPath("inventory-swap", path);
     }
 
     void register() {

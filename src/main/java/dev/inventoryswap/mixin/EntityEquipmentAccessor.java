@@ -1,4 +1,4 @@
-package dev.inventorytrouble.mixin;
+package dev.inventoryswap.mixin;
 
 import net.minecraft.world.entity.EntityEquipment;
 import net.minecraft.world.entity.EquipmentSlot;

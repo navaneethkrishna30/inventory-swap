@@ -1,4 +1,4 @@
-package dev.inventorytrouble.mixin;
+package dev.inventoryswap.mixin;
 
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.entity.EntityEquipment;

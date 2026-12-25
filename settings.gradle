@@ -4,4 +4,4 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-rootProject.name = 'inventory-trouble'
+rootProject.name = 'inventory-swap'

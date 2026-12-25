@@ -1,6 +1,6 @@
-<img src="src/main/resources/assets/inventory-trouble/icon.png" width="128" align="right" alt="Logo: a chest with two arrows">
+<img src="src/main/resources/assets/inventory-swap/icon.png" width="128" align="right" alt="Logo: a chest with two arrows">
 
-# Inventory Trouble
+# Inventory Swap
 
 Two challenges about items. Try to beat Minecraft anyway.
 
@@ -11,7 +11,7 @@ A Fabric mod for Minecraft 26.3 and newer. Only the server needs it, together wi
 | Challenge | What happens |
 |---|---|
 | Shared Inventory `shared-inventory` | Everyone uses the same inventory, armor and offhand |
-| Inventory Shuffle `inventory-shuffle` | Every 3 minutes the inventories change owners. Nobody keeps their own |
+| Inventory Swap `inventory-swap` | Every 3 minutes the inventories change owners. Nobody keeps their own |
 
 **Shared Inventory**
 
@@ -20,10 +20,10 @@ A Fabric mod for Minecraft 26.3 and newer. Only the server needs it, together wi
 - Players who leave and come back find the shared items as they are now.
 - When it stops, the items are split between the players who are online.
 
-**Inventory Shuffle**
+**Inventory Swap**
 
 - Armor and offhand go along. The last 5 seconds are counted down on the screen.
-- Open chests and crafting tables close at a shuffle, so nothing gets lost.
+- Open chests and crafting tables close at a swap, so nothing gets lost.
 - Players with a shared inventory are left out.
 
 ## Commands
@@ -34,11 +34,17 @@ Both are off until an operator starts them.
 |---|---|
 | `/challenge start shared-inventory` | On for everyone. The other one works the same way |
 | `/challenge start shared-inventory <players>` | For these players only |
-| `/challenge set inventory-shuffle <10-3600>` | The seconds between two shuffles |
+| `/challenge set inventory-swap <10-3600>` | The seconds between two swaps |
 | `/challenge stop shared-inventory` | Turns it off |
 
 ## Build
 
 Needs Java 25. `./gradlew build` puts the mod in `build/libs`.
 
-MIT license, see [LICENSE.txt](LICENSE.txt).
+## More challenges
+
+This mod is part of [Panic's Challenges](https://github.com/navaneethkrishna30/panics-challenges), a modpack with all of them.
+
+## License
+
+[MIT](LICENSE.txt). You can freely use, copy, change and share this mod, also in your own mods, modpacks and videos. In return, credit it with a link to this repository: <https://github.com/navaneethkrishna30/inventory-swap>. The license text has that link, so keep the text with every copy.

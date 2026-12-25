@@ -1,26 +1,31 @@
 {
   "schemaVersion": 1,
-  "id": "inventory-trouble",
+  "id": "inventory-swap",
   "version": "${version}",
-  "name": "Inventory Trouble",
+  "name": "Inventory Swap",
   "description": "One inventory for everyone, or inventories that change owners. Challenges for playing with friends.",
   "authors": [
     "Nav"
   ],
+  "contact": {
+    "homepage": "https://github.com/navaneethkrishna30/inventory-swap",
+    "sources": "https://github.com/navaneethkrishna30/inventory-swap",
+    "issues": "https://github.com/navaneethkrishna30/inventory-swap/issues"
+  },
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "dev.inventorytrouble.InventoryTrouble"
+      "dev.inventoryswap.InventorySwapMod"
     ]
   },
   "mixins": [
-    "inventory-trouble.mixins.json"
+    "inventory-swap.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.18.0",
     "fabric-api": "*",
     "minecraft": ">=26.3"
   },
-  "icon": "assets/inventory-trouble/icon.png"
+  "icon": "assets/inventory-swap/icon.png"
 }

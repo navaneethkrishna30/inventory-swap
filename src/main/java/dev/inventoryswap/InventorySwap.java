@@ -1,4 +1,4 @@
-package dev.inventorytrouble;
+package dev.inventoryswap;
 
 import dev.challengecore.Challenge;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -14,16 +14,16 @@ import java.util.List;
 import java.util.concurrent.ThreadLocalRandom;
 
 /** Every few minutes the inventories change owners. Nobody keeps their own. */
-final class InventoryShuffle {
+final class InventorySwap {
     private static final int WARNING_SECONDS = 5;
 
-    private final Challenge challenge = Challenge.register("inventory-shuffle", "Inventory Shuffle",
+    private final Challenge challenge = Challenge.register("inventory-swap", "Inventory Swap",
             "Your items go to someone else, and you get theirs.")
             .setting(180, 10, 3600, n -> "every " + n + " s").onStart(server -> this.ticks = 0);
     private final SharedInventory shared;
     private int ticks;
 
-    InventoryShuffle(SharedInventory shared) {
+    InventorySwap(SharedInventory shared) {
         this.shared = shared;
     }
 
@@ -44,10 +44,10 @@ final class InventoryShuffle {
             return;
         }
         ticks = 0;
-        if (players.size() > 1) shuffle(players);
+        if (players.size() > 1) swap(players);
     }
 
-    private static void shuffle(List<ServerPlayer> players) {
+    private static void swap(List<ServerPlayer> players) {
         // an item on the mouse pointer or in the crafting grid goes back into the inventory first
         for (ServerPlayer p : players) p.closeContainer();
         Collections.shuffle(players, ThreadLocalRandom.current());
